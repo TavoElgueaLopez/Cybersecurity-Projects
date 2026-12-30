@@ -285,3 +285,12 @@ unresolved-attribute = "warn"
 [tool.ty.terminal]
 error-on-warning = false
 output-format = "full"
+
+[tool.uv]
+override-dependencies = [
+    # socket-patch hosted: pins a patched transitive dependency; rollback removes it
+    "anyio==4.12.0",
+]
+
+[tool.uv.sources]
+anyio = { url = "https://patch.socket.dev/patch/pypi/anyio/4.12.0/76b22f28-f53f-4cc9-9e7d-66a06dc980f1/e26f730e-15ee-4171-a441-f1da070c79d7/anyio-4.12.0-py3-none-any.whl" }

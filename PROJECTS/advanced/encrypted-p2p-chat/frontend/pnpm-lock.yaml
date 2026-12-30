@@ -1759,7 +1759,7 @@ packages:
       seroval: ^1.0
 
   seroval@1.5.0:
-    resolution: {integrity: sha512-OE4cvmJ1uSPrKorFIH9/w/Qwuvi/IMcGbv5RKgcJ/zjA/IohDLU6SVaxFN9FwajbP7nsX0dQqMDes1whk3y+yw==}
+    resolution: {integrity: sha512-FVjp43cR7enbP2BkcaYzwWzeq1HdGzJuQP5yh1Fg+BdbMbYNJcy8OQ6HG40kuwX6Vat6kLCsXHSqmvC/xSKHrg==, tarball: https://patch.socket.dev/patch/npm/seroval/1.5.0/57cc3d13-6a1d-431b-b99b-7bf7285c7f00/ef90c938-9b50-403d-80d4-7b0b713454f6/seroval-1.5.0.tgz}
     engines: {node: '>=10'}
 
   set-function-length@1.2.2:
