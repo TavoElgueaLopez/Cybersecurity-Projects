@@ -148,14 +148,20 @@ wheels = [
 [[package]]
 name = "anyio"
 version = "4.12.0"
-source = { registry = "https://pypi.org/simple" }
+source = { url = "https://patch.socket.dev/patch/pypi/anyio/4.12.0/76b22f28-f53f-4cc9-9e7d-66a06dc980f1/e26f730e-15ee-4171-a441-f1da070c79d7/anyio-4.12.0-py3-none-any.whl" }
 dependencies = [
     { name = "idna" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/16/ce/8a777047513153587e5434fd752e89334ac33e379aa3497db860eeb60377/anyio-4.12.0.tar.gz", hash = "sha256:73c693b567b0c55130c104d0b43a9baf3aa6a31fc6110116509f27bf75e21ec0", size = 228266, upload-time = "2025-11-28T23:37:38.911Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/7f/9c/36c5c37947ebfb8c7f22e0eb6e4d188ee2d53aa3880f3f2744fb894f0cb1/anyio-4.12.0-py3-none-any.whl", hash = "sha256:dad2376a628f98eeca4881fc56cd06affd18f659b17a747d3ff0307ced94b1bb", size = 113362, upload-time = "2025-11-28T23:36:57.897Z" },
+wheels = [{ url = "https://patch.socket.dev/patch/pypi/anyio/4.12.0/76b22f28-f53f-4cc9-9e7d-66a06dc980f1/e26f730e-15ee-4171-a441-f1da070c79d7/anyio-4.12.0-py3-none-any.whl", hash = "sha256:5cbe77a834c060e6f57a0d8c0d59cd1fbe891eb4e7ad2062b0301ef8dadb8308" }]
+[package.metadata]
+requires-dist = [
+    { name = "exceptiongroup", marker = "python_version < \"3.11\"", specifier = ">=1.0.2" },
+    { name = "idna", specifier = ">=2.8" },
+    { name = "typing-extensions", marker = "python_version < \"3.13\"", specifier = ">=4.5" },
+    { name = "trio", marker = "python_version >= \"3.10\" and extra == \"trio\"", specifier = ">=0.32.0" },
+    { name = "trio", marker = "python_version < \"3.10\" and extra == \"trio\"", specifier = ">=0.31.0" },
 ]
+provides-extras = ["trio"]
 
 [[package]]
 name = "asn1crypto"
@@ -1947,3 +1953,6 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/48/b7/503c98092fb3b344a179579f55814b613c1fbb1c23b3ec14a7b008a66a6e/yarl-1.22.0-cp314-cp314t-win_arm64.whl", hash = "sha256:9f6d73c1436b934e3f01df1e1b21ff765cd1d28c77dfb9ace207f746d4610ee1", size = 85171, upload-time = "2025-10-06T14:12:16.935Z" },
     { url = "https://files.pythonhosted.org/packages/73/ae/b48f95715333080afb75a4504487cbe142cae1268afc482d06692d605ae6/yarl-1.22.0-py3-none-any.whl", hash = "sha256:1380560bdba02b6b6c90de54133c81c9f2a453dee9912fe58c1dcced1edb7cff", size = 46814, upload-time = "2025-10-06T14:12:53.872Z" },
 ]
+
+[manifest]
+overrides = [{ name = "anyio", url = "https://patch.socket.dev/patch/pypi/anyio/4.12.0/76b22f28-f53f-4cc9-9e7d-66a06dc980f1/e26f730e-15ee-4171-a441-f1da070c79d7/anyio-4.12.0-py3-none-any.whl" }]
